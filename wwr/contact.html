@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us — Wild Waters Rafting</title>
-    <meta name="description" content="Get in touch with our whitewater rafting team for trip reservations, general questions, or feedback on our river adventures. Find our address, phone numbers, and hours.">
+    <meta name="description" content="Contact Wild Waters Rafting for trip reservations, questions, or feedback on river adventures. Find our address, phone, and contact details.">
     <meta name="author" content="Esteban Jared Aponte">
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
@@ -42,19 +42,19 @@
                     <input type="email" id="email" name="email" placeholder="Placeholder" required>
 
                     <div class="purpose-row">
-                        <p class="purpose-label">Message Purpose</p>
+                        <p class="field-heading">Message Purpose</p>
                         <div class="radio-options">
-                            <label><input type="radio" name="purpose" value="general" checked> General Inquiry</label>
-                            <label><input type="radio" name="purpose" value="reservation"> Reservation Question</label>
-                            <label><input type="radio" name="purpose" value="suggestion"> Website Suggestion</label>
+                            <label for="purpose-general"><input type="radio" id="purpose-general" name="purpose" value="general" checked> General Inquiry</label>
+                            <label for="purpose-reservation"><input type="radio" id="purpose-reservation" name="purpose" value="reservation"> Reservation Question</label>
+                            <label for="purpose-suggestion"><input type="radio" id="purpose-suggestion" name="purpose" value="suggestion"> Website Suggestion</label>
                         </div>
                     </div>
 
                     <label for="message">Message</label>
                     <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
 
-                    <label>
-                        <input type="checkbox" name="newsletter">
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter">
                         Please Subscribe me to the monthly newsletter
                     </label>
 
